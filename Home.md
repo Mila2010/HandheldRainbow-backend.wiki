@@ -1,6 +1,6 @@
 **Step 2: Assemble "Raspberry Pi" with "Unicorn" lights array**
 
-For the step 2 we are going to use the following components:
+`For the step 2 we are going to use the following components:`
 
 * Raspberry Pi
 * Unicorn lights array board
@@ -10,7 +10,7 @@ For the step 2 we are going to use the following components:
 * Wires of 3 color
 * Additional wires - adapters 
  
-    Instruction:
+ ` Instruction:`
 
 1. Cut 6 wires of 3 colors (2 wires for each color)
 2. Stripe the end of the wires 
