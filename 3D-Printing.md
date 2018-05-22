@@ -24,4 +24,4 @@
 12.	Make sure to clean up printing nozzle from the material leftovers using forceps 
 13.	Using available printer’s controls, choose input file on the SD card and start printing 
 14.	Observe printing 
-15.	When printing has been finished, carefully detach printed shape from printing plate using ?
+15.	When printing has been finished, carefully detach printed shape from printing plate using any useful tool
